@@ -2,7 +2,7 @@
   "version": 2,
   "builds": [
     {
-      "src": "wastepulse_backend/wsgi.py",
+      "src": "core/wsgi.py",
       "use": "@vercel/python",
       "config": { "maxLambdaSize": "50mb", "runtime": "python3.11" }
     }
@@ -10,7 +10,7 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "wastepulse_backend/wsgi.py"
+      "dest": "core/wsgi.py"
     }
   ]
 }
